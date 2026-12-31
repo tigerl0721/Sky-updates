@@ -1,7 +1,13 @@
 {
-  "code": 20,
-  "version": "0.12.0",
-  "size": 385899611,
-  "sha256": "3263536ad3f9cfdaa902b1a2769781a52430288613c46c85b3f427a1f5149bce",
-  "url": "https://github.com/tigerl0721/sky-updates/releases/download/v0.12.0/sky-island.apk"
+ "code": 22,
+ "version": "0.12.2",
+ "say": "빛기둥이 더 굵고 진해졌어요.",
+ "apk_code": 21,
+ "patch": {
+  "base": 21,
+  "file": "patch-21-22.pck",
+  "size": 316240,
+  "sha256": "df7246cdca76f6fc8c706686958689fa6893d4951901ccbe5bce3fbab19f32f6",
+  "sig": "jLh5IB5vOkolhouuoY+2nUtLAM/PwBcqADJE067UwprbjGR+OBe3tVAKeUxZpLISgjo57lfmBDmDlK+fwCdyd1fv7C3SCxY8p+E0YvJvNLRfZY4ExNQpIogrAd3KHHC/KfAW7VhKxDQZVO2jciL0ODz3Nxd3jMmi9RtU7iODJsS9it5oYNQOJPlvopmUkG+wPNsQoyKBYg9NAULiREF5H9z39KMcOFO3m1XD2xq8PR7tExsA3cSrOo43Dst5pRuOKbTp5ISzmgsjSR4n3ME3ezD6wcPL9T8SPoBm2d5fieZmF79MgfmuwQF+MJMfcuHRgjSAbsy3ADLuAwu8bGT0xg=="
+ }
 }
