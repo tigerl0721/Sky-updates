@@ -1,9 +1,22 @@
 {
- "code": 23,
- "version": "0.12.3",
- "say": "다시 시작 단추와 바뀐 점 창이 생겼어요.",
+ "code": 24,
+ "version": "0.13.0",
+ "say": "새 보드게임 여섯 가지와 진짜 협동!",
  "apk_code": 21,
  "notes": [
+  {
+   "code": 24,
+   "version": "0.13.0",
+   "list": [
+    "새 보드게임 여섯 가지! 무지개 카드, 반짝 동굴, 별 섬 주사위, 거짓말 상자, 윷놀이, 번쩍 잡기",
+    "윷놀이는 말을 2개, 3개, 4개 중에서 골라요",
+    "보드게임을 할 때 얼마나 길게 할지 고를 수 있어요",
+    "하늘섬 한 바퀴는 끝까지 겨룰 수 있고, 멈췄다가 다음에 이어 할 수 있어요",
+    "톡톡 얼음 호수와 변장한 두건단의 규칙이 새로워졌어요. 두 배 찬스도 생겼어요",
+    "함께 막는 놀이와 함께 하는 요리는 서로 도와야만 이길 수 있게 바뀌었어요. 외치기 단추로 알려 줘요",
+    "모험에서 가야 할 곳을 빛기둥과 화살표, 남은 거리로 알려 줘요"
+   ]
+  },
   {
    "code": 23,
    "version": "0.12.3",
@@ -31,9 +44,9 @@
  ],
  "patch": {
   "base": 21,
-  "file": "patch-21-23.pck",
-  "size": 362868,
-  "sha256": "bde5fef9704afee8b7a7653d88ad1ad410c7d5eec927ad658b240d32515bdba8",
-  "sig": "Efbu1Q/sJ6WNdwcEBEGwA71fQF+lBGip92ajBNZZzNZ9eDk3NtEYmCu7RxIHxVXigePALEXw2MOZ8iKG0jUaCa9x5RipAULXuZhyrXOeGl+FMuBq4wYamEwm4Q0T+NhO7N3aDp5Mi+waaL5W6eHuSx72D+7JZQEwub+Xe3Ge8+5xlLQG15F+X8DEhNv3BRfQNeaag1dxRSHQffU4ht+D+YwC3OVmz78XJdMHQrQhIR++NoyCvDkU1/Jf3SCBNtAizYYqeD1B7e+96BO4wLs2T1gl2DaXbl2ATcCXE6yNCh1NE/5chtmltxSnB3UiIJPwai5MCZhbZFgWF0Ah0nIKxA=="
+  "file": "patch-21-24.pck",
+  "size": 1110280,
+  "sha256": "08dc725d84b53bef2836749278274cf24fc507043b31f91e3ded975faf7b2100",
+  "sig": "SASzpYNLrLshYwxltJm8VvdUvnZbIdN2K92n+DpsX2ATMQ53D0wYBckppFgh5uTdQvW94mcrOSs99mA5yxX4eWcA773ndkRrdgGNdnFnzAgoL20zIWePQ5xcJQcefVJqGIhg/TjhtP5K6Bx/a+0nV++eVTh2WlNt86qZLSsjcNm69Lr7l7CPXg1ruZ+0+IQjnpfRt7fUrlmPXmgbeb4CEbrbfWbwaxLmjQDegH3yMb/PFhPBEqXS71qwV/31C9B559jD0PYNW/mo4hqaHLGcwzgXFucPA+v3rrvu12pTlN51POBiI56/qKVDCc/h3nCsDtX37L70owonzOUxZNEK2w=="
  }
 }
