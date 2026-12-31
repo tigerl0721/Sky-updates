@@ -1,13 +1,39 @@
 {
- "code": 22,
- "version": "0.12.2",
- "say": "빛기둥이 더 굵고 진해졌어요.",
+ "code": 23,
+ "version": "0.12.3",
+ "say": "다시 시작 단추와 바뀐 점 창이 생겼어요.",
  "apk_code": 21,
+ "notes": [
+  {
+   "code": 23,
+   "version": "0.12.3",
+   "list": [
+    "업데이트를 다 받으면 '다시 시작' 단추로 바로 새 버전을 켤 수 있어요",
+    "새 버전에서 무엇이 바뀌었는지 이 창으로 알려 줘요. 첫 화면의 '바뀐 점'에서 언제든 다시 볼 수 있어요"
+   ]
+  },
+  {
+   "code": 22,
+   "version": "0.12.2",
+   "list": [
+    "모험의 빛기둥이 훨씬 굵고 진해져서 멀리서도 잘 보여요"
+   ]
+  },
+  {
+   "code": 21,
+   "version": "0.12.1",
+   "list": [
+    "이제 게임 안에서 새 버전을 받을 수 있어요",
+    "하늘 학교 영어 문제에서 그림이 안 나오던 것을 고쳤어요",
+    "설치 파일이 26MB 작아졌어요"
+   ]
+  }
+ ],
  "patch": {
   "base": 21,
-  "file": "patch-21-22.pck",
-  "size": 316240,
-  "sha256": "df7246cdca76f6fc8c706686958689fa6893d4951901ccbe5bce3fbab19f32f6",
-  "sig": "jLh5IB5vOkolhouuoY+2nUtLAM/PwBcqADJE067UwprbjGR+OBe3tVAKeUxZpLISgjo57lfmBDmDlK+fwCdyd1fv7C3SCxY8p+E0YvJvNLRfZY4ExNQpIogrAd3KHHC/KfAW7VhKxDQZVO2jciL0ODz3Nxd3jMmi9RtU7iODJsS9it5oYNQOJPlvopmUkG+wPNsQoyKBYg9NAULiREF5H9z39KMcOFO3m1XD2xq8PR7tExsA3cSrOo43Dst5pRuOKbTp5ISzmgsjSR4n3ME3ezD6wcPL9T8SPoBm2d5fieZmF79MgfmuwQF+MJMfcuHRgjSAbsy3ADLuAwu8bGT0xg=="
+  "file": "patch-21-23.pck",
+  "size": 362868,
+  "sha256": "bde5fef9704afee8b7a7653d88ad1ad410c7d5eec927ad658b240d32515bdba8",
+  "sig": "Efbu1Q/sJ6WNdwcEBEGwA71fQF+lBGip92ajBNZZzNZ9eDk3NtEYmCu7RxIHxVXigePALEXw2MOZ8iKG0jUaCa9x5RipAULXuZhyrXOeGl+FMuBq4wYamEwm4Q0T+NhO7N3aDp5Mi+waaL5W6eHuSx72D+7JZQEwub+Xe3Ge8+5xlLQG15F+X8DEhNv3BRfQNeaag1dxRSHQffU4ht+D+YwC3OVmz78XJdMHQrQhIR++NoyCvDkU1/Jf3SCBNtAizYYqeD1B7e+96BO4wLs2T1gl2DaXbl2ATcCXE6yNCh1NE/5chtmltxSnB3UiIJPwai5MCZhbZFgWF0Ah0nIKxA=="
  }
 }
