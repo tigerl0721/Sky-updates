@@ -1,9 +1,23 @@
 {
- "code": 30,
- "version": "0.18.0",
- "say": "모험 직업이 열둘로! 보조 직업도 하나 더 가져요",
+ "code": 31,
+ "version": "0.19.0",
+ "say": "종합 운동회가 열렸어요! 도전 카드와 새 두 배 찬스도 있어요",
  "apk_code": 21,
  "notes": [
+  {
+   "code": 31,
+   "version": "0.19.0",
+   "list": [
+    "종합 운동회! 운동장, 보드게임, 춤, 하늘탑, 공방까지 서른일곱 종목에서 셋·다섯·일곱을 이어서 겨뤄요",
+    "하늘 운동장 창의 금빛 단추로 시작해요. 모두 랜덤, 직접 고르기, 돌아가며 하나씩 고르기",
+    "순위대로 10·7·5·3점, 마지막 종목은 두 배! 끝까지 누가 이길지 몰라요",
+    "우승하면 시상대와 가족사진, 운동장 옆에 이름이 적힌 금빛 컵이 서요",
+    "도전 카드: 악어 이빨, 얼음 호수, 하늘탑, 풍선 77, 통통 해적에서 가끔 나와요. 해내면 더 받고 못 하면 조금 잃어요. 안 눌러도 돼요",
+    "풍선 77과 통통 해적에도 두 배 찬스가 생겼어요",
+    "과일 종치기: 한 게임에 한 번 '내가 먼저!'를 외쳐요. 다음 종을 맞히면 두 장씩 더, 늦으면 세 장을 줘요",
+    "과일 종치기에서 내 이름표가 화면 아래로 잘리던 것을 고쳤어요"
+   ]
+  },
   {
    "code": 30,
    "version": "0.18.0",
@@ -117,9 +131,9 @@
  ],
  "patch": {
   "base": 21,
-  "file": "patch-21-30.pck",
-  "size": 13364140,
-  "sha256": "45dd17a1e6a2e8dfcb88fe554aae18d76ec2a4411a9a9730c036c65208a8d515",
-  "sig": "MvlV8Sy1VwDMFou99kraY1+r7oU9F42cKiVmmI08D09q1JNWhiKbSpmXlHUtCuy/1Usl2LF1q35m3l/fvFiSSxiDYCL2Hzb9FAYxXSbMYBYwVKhj+MpVR6rL8laT4cI2BhL3oheyAbXwcuITKVYVelnJn8YBqmZJzVzkl0pT0CaHDCXlyNN8biQgJvqDOmb6e21VuOIBzMAK5b2n5PgsdQO6tqLrro9EdJK82UZHaLPrljnyiglRELMkq1tpf/xCNDVgLWBwY/W4KO4Y4S5JYPmpG1twpMZWrM6JySlhu4UolaXh+uqemwAB79y3QuARGpK8XJDV3jVqaqQUh/XbjQ=="
+  "file": "patch-21-31.pck",
+  "size": 13528764,
+  "sha256": "590ead334a19bb4fc00eaab2eedf570905a2cb692c3e27278dec258feca52fbc",
+  "sig": "mQ58UNNFM+rAQvH4aH48I7PwBx4JHWL4cPQxLscg5i9qSmE+00t11Haqra7BeIWIeHgPjA//KfQ2v/l/BJqLZURW2Rb4KE9rk8vR6ocVjtrzF1BUeVkdaX9RKO+RqNd6LYfIXXfoCHXnTCCQyMtnJzRe8AN6ff5Nl5MtUH7VVB47Zq9eHwaS1LkG3ALHoQzpuffpi6/1SIqYpLjbh4pzTptNhf8ytkUTOwKZMFRUqIwop/idhq8ZANQdqsbQoXNfbvDJjwB/FPT7bC2Mar0RzQVFbHCPsnADt3/w/ZtvBEfzfJCf8sTMVjge1zeOM0uKJuvohamAHw4gdeMItshgdw=="
  }
 }
