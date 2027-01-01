@@ -1,9 +1,21 @@
 {
- "code": 27,
- "version": "0.15.0",
- "say": "색칠 숨바꼭질이 생겼어요! 하얀 솜인형에 색을 칠해 숨어 보세요",
+ "code": 28,
+ "version": "0.16.0",
+ "say": "새 보드게임 '두건단 마을'! 여덟 이웃 가운데 숨은 두건단 둘을 찾아요",
  "apk_code": 21,
  "notes": [
+  {
+   "code": 28,
+   "version": "0.16.0",
+   "list": [
+    "놀이 탁자에 새 보드게임 '두건단 마을'이 생겼어요! 여덟 이웃 가운데 숨은 두건단 둘을 찾아요",
+    "밤마다 한 곳에 다녀오며 누구를 만났는지 기억하세요. 아침에 누군가는 거짓말을 해요",
+    "탐정은 정체를 알아내고, 치유사는 한 이웃을 지켜요. 내가 두건단이 될 수도 있어요!",
+    "고양이 앵두, 여우 감자, 고슴도치 보리… 마을 이웃들은 저마다 성격이 달라요",
+    "잠이 들어도 구름 위에서 내려다보며 두건단을 맞히면 점수를 얻어요",
+    "한 화면에서 할 때는 카드를 누르고 있는 동안만 보여요. 저마다 휴대폰으로도 넷까지 할 수 있어요"
+   ]
+  },
   {
    "code": 27,
    "version": "0.15.0",
@@ -77,9 +89,9 @@
  ],
  "patch": {
   "base": 21,
-  "file": "patch-21-27.pck",
-  "size": 5636028,
-  "sha256": "b2356a428d893f7917cbd1a8129e2bd025d6c94912fa527f0e3aeb56f4841dd9",
-  "sig": "jNmunDQoa/o8jtMEOh/XZKG4URUNSn9oPRLkLOGkZy/az/xazc1rmvmVp1Ui+mCCByHmptuNFB/Q9Wv51meuTHufXz5GQCgh4HjkttgI4RfHL7YYjwhzf13BCoSWs2tC/K7DZzVR4zSzG3Hej7bIpa3eZFvgrowT/SM0hXdxP2hMNTboKCxoQY6ZeSAlPZcn5Ll+E+9ZGMB4QpBjYC5OzJDJycZB10TWSmsM6sE8A0XfhU5sPBFhmdt/oVVV9XzU/ym+rglFIl6ZSZ8p7wc77q52y950pi8fef58XYn5azvUPW3O56YYv6Baqgib4eo6FRxzVCUf4YR+vG03zWdgVw=="
+  "file": "patch-21-28.pck",
+  "size": 7732456,
+  "sha256": "6d8fec126d59fac737172064176e48953422803b1fc4bfdab4efbd4cd518d388",
+  "sig": "fA6g6i0H25Ubb9VtjMSYEyDQR4HNtpa769mqfHfB3fGqYJ+6RPW3kCLGozQWtiVcwH6arFrphFSrk1vspzUr3RPRt0507A7uPQAEdg4tgrlxSDS0365KmU3Hu61AID0CxS0pgoBDE37O+oVKyZau4bI9mwaKCaU+TGvvSvm+96cDIsrORngUAoWetR1JvPI9wxSV4pKkuACyPAMpszIMYFvFyS5iuZCi6TRg2CZMAQuf4CRTfneX9hdTTlJEFwcoNNyg88KnQ+TRzcIveCZ/IeiXZ+FWN/fv2BOQfHkDr3Dj4aaxbtS3RvdjkvCy7L1TPP8c2aGQoz2U8RrBlSAzSA=="
  }
 }
