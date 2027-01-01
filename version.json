@@ -1,9 +1,17 @@
 {
- "code": 25,
- "version": "0.14.0",
- "say": "하늘 운동장이 열렸어요!",
+ "code": 26,
+ "version": "0.14.1",
+ "say": "건물 옮기기 고침",
  "apk_code": 21,
  "notes": [
+  {
+   "code": 26,
+   "version": "0.14.1",
+   "list": [
+    "건물 옮기기를 누른 뒤 다른 건물 놀이가 안 열리던 것을 고쳤어요",
+    "옮길 물건을 고르는 동안 '그만하기' 단추가 보여요. 하나 옮기면 저절로 끝나요"
+   ]
+  },
   {
    "code": 25,
    "version": "0.14.0",
@@ -56,9 +64,9 @@
  ],
  "patch": {
   "base": 21,
-  "file": "patch-21-25.pck",
-  "size": 1927848,
-  "sha256": "2ff7726a3b36bc75bf95005facfd7aa47711b26e0ed3cae37211f4e1446ebecd",
-  "sig": "EUkxV62Qq2L5yO9bzMiPfpXfz56A38xDoeF8D9d4v2tw05WIogXEHDiPDL9VVXh2zRJ+J0L++POVsvUtYF4/c7YnhVNWCspJoWFw8xIRUjWuM7L6oKJqbt+CE4chQKWyujcd3fE/+uyCCWf2H991xsiui1n/cXdxd98WFwzyh8RdSgRo3ntiBhhuoQdmMGdFL+CcuBqWnVRlFeEfPlJUQYITs0xmEC3f2i1R6JB3LnIAceNPYNNuysAVdR+jqO7NNk5yr0bQpAvYJae/0RFQYw/6pZS5/E7Qzt6lqODEUWNVIhgOkDo36pqiakOKz7rgXhh8TdAmvqhR/Cpn5jdo7w=="
+  "file": "patch-21-26.pck",
+  "size": 1928856,
+  "sha256": "6570747a0b6e91654a282055ff5b126a033e7ed7f04039624080c7eda3895e96",
+  "sig": "BvMhI41tGGPXcvr+/58O3z9rOIkNb47DB7WXSk9are8kvelNjAicae95YpU/h6pyMvi9ICoHbWQQRqmVbpvonAfxWLkflnbCSlZIUgoMAAfEQa0xUa36JhJ86e7h07pDs8UUSAO6xhJUVuYXt2Z9+YJ7ihHlV/xOAdZjlVEWUJReQTE0WZ/2T14ebIdGOOf9CrBPU7J72LwlJtY25xIOdCb7FoHLIVVk+QZUwDoE/CMNEq+y662Z7ek7TGtc95N7I+RdoJMrwtzV2Mm7zz7y/MzrvTVoyaxIKm7ml9d6NjqDYOVTJ84078TlARP+iWm/m4FV1tOq3Zj7s0JsntUntQ=="
  }
 }
