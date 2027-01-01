@@ -1,9 +1,17 @@
 {
- "code": 33,
- "version": "0.20.1",
- "say": "느린 휴대폰도 함께 시작해요. 말풍선이 안내 글을 가리지 않아요",
+ "code": 34,
+ "version": "0.20.2",
+ "say": "머리카락 떨림과 반짝이 효과를 고쳤어요",
  "apk_code": 21,
  "notes": [
+  {
+   "code": 34,
+   "version": "0.20.2",
+   "list": [
+    "머리카락이 파닥파닥 떨리던 것을 고쳤어요. 이제 부드럽게 찰랑여요",
+    "꽃가루와 반짝이가 절반은 엉뚱한 곳에서 터지던 것을 고쳤어요. 이제 제자리에서 팡!"
+   ]
+  },
   {
    "code": 33,
    "version": "0.20.1",
@@ -151,9 +159,9 @@
  ],
  "patch": {
   "base": 21,
-  "file": "patch-21-33.pck",
-  "size": 14922728,
-  "sha256": "c9254e1b0eaa4a14d870c32df45462b66696a4de31481caed212644fa9c2cbf3",
-  "sig": "eUvmbOyoChHlGE1brKLkYnAaVp3mG4DfojvdEUn9QumcKZy5KhpdPHlUL4PZ6IE/krisQP7EAWbNNanUPXfCY/dIZELj15G3wrddeWg6SQzgpbL9WfmPOGMAJa63iWyy/yVvwbS4r62i2/mQA0z93iFNdMRZN+SaA/lTAsjucUii4b0xYOyV8wzi1/4nSn69XvdO0BoVvBwFL7ARp70Iw3xPtnH7ioxGymSLzFwKqnDWAmaKNblVA5bkn+duLHJZGWXmq63uune0stQRBQexV8MBBOttS8+ytx3EsTaQP4Z+SWp/7WxLGeS0HGKlwYK1Ucf9tjdoD51Bw/50mVEHkw=="
+  "file": "patch-21-34.pck",
+  "size": 15064440,
+  "sha256": "d531e7582e1160f8bb104873caa16dc8eb29d788f2edcd19bc44592f9350518e",
+  "sig": "E8n+q4UW2mZGnSG285Dv7KbAKYGxFQw38jH/i8rKW68MwG++NKDEgsFWc+uttVf7YucMHGm03dcwgjEU/ZtqxzYM4QdY7GTaA4gXEHe+J9NUpCDqoCl+w3IV2Vn4Y2XI3UuI8/5PV82gSVAN240KjqVo1v55LEJrsxnpTwL+FMGs4fxEMezfJq46BTTcsSgFccjPpmtNxnz+oZun3i4TaocanRrjjfe9IrSXKHiGgAUrH40MpuOCiG2MdvrgODGx1UPOwSvb76A+RE4YKQOTwd2v6G7ILrbcP4TmPVmM3yp+S9HR3mFm5FSjLzg4KigK6zBZvUGMOPsOGZbcMqwhww=="
  }
 }
