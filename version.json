@@ -1,9 +1,23 @@
 {
- "code": 28,
- "version": "0.16.0",
- "say": "새 보드게임 '두건단 마을'! 여덟 이웃 가운데 숨은 두건단 둘을 찾아요",
+ "code": 29,
+ "version": "0.17.0",
+ "say": "운동장에 새 종목 여섯 가지가 생겼어요!",
  "apk_code": 21,
  "notes": [
+  {
+   "code": 29,
+   "version": "0.17.0",
+   "list": [
+    "하늘 운동장에 새 종목 여섯 가지가 생겼어요! 모두 열세 종목이에요",
+    "구름 밀치기: 힘을 모아 밀고, 밀려올 땐 폴짝! 떨어져도 구름을 타고 솜을 던져 방해해요",
+    "꼬리잡기: 남의 꼬리를 잡으면 잡은 자리부터 끝까지 내 것. 금빛 꼬리를 노려요",
+    "제기 주고받기: 이어질수록 걸린 점수가 커져요. 놓치게 만든 사람이 모두 가져가요",
+    "얼음 컬링: 휘게 밀고, 쓱쓱 문지르고, 남의 돌을 쳐 내요. 마지막 돌까지 모르는 승부!",
+    "박 터뜨리기: 함께 치지만 마지막 한 방은 한 사람 것. 반짝이는 별은 세 배!",
+    "꼬마야 꼬마야: 온 가족이 한편. 내 시킴말이 다른 사람 화면에만 보여요. 서로 불러 주세요!",
+    "윷놀이에서 윷이나 모가 나왔을 때 생기던 작은 문제를 고쳤어요"
+   ]
+  },
   {
    "code": 28,
    "version": "0.16.0",
@@ -89,9 +103,9 @@
  ],
  "patch": {
   "base": 21,
-  "file": "patch-21-28.pck",
-  "size": 7732456,
-  "sha256": "6d8fec126d59fac737172064176e48953422803b1fc4bfdab4efbd4cd518d388",
-  "sig": "fA6g6i0H25Ubb9VtjMSYEyDQR4HNtpa769mqfHfB3fGqYJ+6RPW3kCLGozQWtiVcwH6arFrphFSrk1vspzUr3RPRt0507A7uPQAEdg4tgrlxSDS0365KmU3Hu61AID0CxS0pgoBDE37O+oVKyZau4bI9mwaKCaU+TGvvSvm+96cDIsrORngUAoWetR1JvPI9wxSV4pKkuACyPAMpszIMYFvFyS5iuZCi6TRg2CZMAQuf4CRTfneX9hdTTlJEFwcoNNyg88KnQ+TRzcIveCZ/IeiXZ+FWN/fv2BOQfHkDr3Dj4aaxbtS3RvdjkvCy7L1TPP8c2aGQoz2U8RrBlSAzSA=="
+  "file": "patch-21-29.pck",
+  "size": 7940024,
+  "sha256": "cf7a332bee469a0bc6f6ee879d4262b7f4591e3296deb19148bdf759c541f3f9",
+  "sig": "GpY38BRgvfrLvGGWZccHkZv65rGChqwMmSZn3uce18l201hquCNusP/r0aE07LNkB8BAeVPpyHdeEuPtbx1igfkIZ5D6pNTl2N4OmH0G5zrRUstT7oLGMe6mdPdz444sSNPyon0JYttZIfZUjPS5hsY4fNBA5Odpzo5sVrMcgeAOZJ8ajTpTBDFxmLyZ2wA5uAWS4DCby8gBIG6JK+njIa0P8QhdbECa1A6wOMgpiYSfPKNHu8pEjF07bIF4K/xSPWSPPEXIhv6sEHfvIEfeKgJMz78AVRITchZ4Owllvyct+YpGntpp1qErm8rCUxGWuCfFuqzfvyecwtrxYK59Mw=="
  }
 }
