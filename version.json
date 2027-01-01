@@ -1,9 +1,21 @@
 {
- "code": 31,
- "version": "0.19.0",
- "say": "종합 운동회가 열렸어요! 도전 카드와 새 두 배 찬스도 있어요",
+ "code": 32,
+ "version": "0.20.0",
+ "say": "가족이 함께 오르는 탑과 정리 공방이 진짜 협동 놀이로! 함께 쾅!, 갈림 구름, 무거운 상자",
  "apk_code": 21,
  "notes": [
+  {
+   "code": 32,
+   "version": "0.20.0",
+   "list": [
+    "점프 타워와 정리 공방이 진짜 협동 놀이가 되었어요 (가족이 함께 할 때)",
+    "문과 쉼터는 모두 함께 \"쾅!\" 눌러야 열려요. \"하나 둘 셋!\"을 누르면 모두의 화면에서 같이 세요",
+    "갈림 구름: 노랑과 보라 가운데 하나만 진짜! 답은 한 사람에게만 보여요. 서로 물어보고 알려 주세요",
+    "공방의 무거운 상자는 둘이 함께 꾹 누르고 있어야 들려요",
+    "말로 찾기와 이어 조립은 다 되면 모두 함께 도장을 쾅!",
+    "처음 들어가면 바뀐 놀이 방법을 그림으로 알려 줘요"
+   ]
+  },
   {
    "code": 31,
    "version": "0.19.0",
@@ -131,9 +143,9 @@
  ],
  "patch": {
   "base": 21,
-  "file": "patch-21-31.pck",
-  "size": 13528764,
-  "sha256": "590ead334a19bb4fc00eaab2eedf570905a2cb692c3e27278dec258feca52fbc",
-  "sig": "mQ58UNNFM+rAQvH4aH48I7PwBx4JHWL4cPQxLscg5i9qSmE+00t11Haqra7BeIWIeHgPjA//KfQ2v/l/BJqLZURW2Rb4KE9rk8vR6ocVjtrzF1BUeVkdaX9RKO+RqNd6LYfIXXfoCHXnTCCQyMtnJzRe8AN6ff5Nl5MtUH7VVB47Zq9eHwaS1LkG3ALHoQzpuffpi6/1SIqYpLjbh4pzTptNhf8ytkUTOwKZMFRUqIwop/idhq8ZANQdqsbQoXNfbvDJjwB/FPT7bC2Mar0RzQVFbHCPsnADt3/w/ZtvBEfzfJCf8sTMVjge1zeOM0uKJuvohamAHw4gdeMItshgdw=="
+  "file": "patch-21-32.pck",
+  "size": 14924552,
+  "sha256": "6ba26068cf299626b04b9903098216494e1ed71602801e15f8f3acf381d189fa",
+  "sig": "Bjrjd1j7VjzwgG8Kx1sL762Q7nmJ6tlAeeW3cmAkrqGKKdhomzs1VsTaTltm2GHC/CxhcpqNYsCHxVywnWHS1sSDEEKLlJ8JOAWuwEepEfaasuWjmv9sSgs6U0Tl4i5t5oKjSIQf+8KcLgmC1NaCB2FLvjj2NJghuyvikuOVYEBni0FiS4rvjcdZZcr1n97YjLUNotemVysbVhSxtPctdNi5av9+Pysb/zz/IaAS2UOQOmZaofYrzSOntj0XgIDCGmG91KTEJqmtQQ4gV4ycb0brbnqp3gmzMfppxQh/6LNnFKQObpFOD9oJdgdM4j9cNcx/fbhAWggC4ZT+COhI6g=="
  }
 }
