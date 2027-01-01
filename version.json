@@ -1,9 +1,17 @@
 {
- "code": 32,
- "version": "0.20.0",
- "say": "가족이 함께 오르는 탑과 정리 공방이 진짜 협동 놀이로! 함께 쾅!, 갈림 구름, 무거운 상자",
+ "code": 33,
+ "version": "0.20.1",
+ "say": "느린 휴대폰도 함께 시작해요. 말풍선이 안내 글을 가리지 않아요",
  "apk_code": 21,
  "notes": [
+  {
+   "code": 33,
+   "version": "0.20.1",
+   "list": [
+    "앉자마자 놀이가 시작되면 느린 휴대폰만 섬으로 돌아가던 문제를 고쳤어요",
+    "가족의 말풍선이 안내 글을 가리지 않아요"
+   ]
+  },
   {
    "code": 32,
    "version": "0.20.0",
@@ -143,9 +151,9 @@
  ],
  "patch": {
   "base": 21,
-  "file": "patch-21-32.pck",
-  "size": 14924552,
-  "sha256": "6ba26068cf299626b04b9903098216494e1ed71602801e15f8f3acf381d189fa",
-  "sig": "Bjrjd1j7VjzwgG8Kx1sL762Q7nmJ6tlAeeW3cmAkrqGKKdhomzs1VsTaTltm2GHC/CxhcpqNYsCHxVywnWHS1sSDEEKLlJ8JOAWuwEepEfaasuWjmv9sSgs6U0Tl4i5t5oKjSIQf+8KcLgmC1NaCB2FLvjj2NJghuyvikuOVYEBni0FiS4rvjcdZZcr1n97YjLUNotemVysbVhSxtPctdNi5av9+Pysb/zz/IaAS2UOQOmZaofYrzSOntj0XgIDCGmG91KTEJqmtQQ4gV4ycb0brbnqp3gmzMfppxQh/6LNnFKQObpFOD9oJdgdM4j9cNcx/fbhAWggC4ZT+COhI6g=="
+  "file": "patch-21-33.pck",
+  "size": 14922728,
+  "sha256": "c9254e1b0eaa4a14d870c32df45462b66696a4de31481caed212644fa9c2cbf3",
+  "sig": "eUvmbOyoChHlGE1brKLkYnAaVp3mG4DfojvdEUn9QumcKZy5KhpdPHlUL4PZ6IE/krisQP7EAWbNNanUPXfCY/dIZELj15G3wrddeWg6SQzgpbL9WfmPOGMAJa63iWyy/yVvwbS4r62i2/mQA0z93iFNdMRZN+SaA/lTAsjucUii4b0xYOyV8wzi1/4nSn69XvdO0BoVvBwFL7ARp70Iw3xPtnH7ioxGymSLzFwKqnDWAmaKNblVA5bkn+duLHJZGWXmq63uune0stQRBQexV8MBBOttS8+ytx3EsTaQP4Z+SWp/7WxLGeS0HGKlwYK1Ucf9tjdoD51Bw/50mVEHkw=="
  }
 }
