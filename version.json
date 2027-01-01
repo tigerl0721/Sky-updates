@@ -1,9 +1,23 @@
 {
- "code": 29,
- "version": "0.17.0",
- "say": "운동장에 새 종목 여섯 가지가 생겼어요!",
+ "code": 30,
+ "version": "0.18.0",
+ "say": "모험 직업이 열둘로! 보조 직업도 하나 더 가져요",
  "apk_code": 21,
  "notes": [
+  {
+   "code": 30,
+   "version": "0.18.0",
+   "list": [
+    "모험 직업이 여섯에서 열둘로! 뱀파이어, 발명가, 강아지 조련사, 무대 가수, 그림자 무사, 연금술사",
+    "뱀파이어: 기술을 쓰며 하트를 채워요. 대신 회복 물약은 반만 들어요",
+    "발명가: 포탑을 세워 가족을 엄호해요. 렌치로 두드리면 포탑이 더 빨라져요",
+    "강아지 조련사: 별빛 강아지를 불러요. 무대 가수: 박자에 맞추면 더 세져요",
+    "그림자 무사: 숨었다가 등 뒤에서! 연금술사: 불·얼음·끈끈이를 섞으면 펑!",
+    "직업을 두 개 가져요! 모험 직업 하나에 보조 직업 하나를 함께 골라요",
+    "보조 직업 여덟: 대장장이, 약초사, 보석 세공사, 재봉사, 요리사, 탐험가, 음악가, 낚시꾼. 싸울 때 힘, 생활 솜씨, 기술이 하나씩 있어요",
+    "직업 짝이 예순여섯 가지가 됐어요. 가족끼리 어떤 짝이 되는지 찾아보세요"
+   ]
+  },
   {
    "code": 29,
    "version": "0.17.0",
@@ -103,9 +117,9 @@
  ],
  "patch": {
   "base": 21,
-  "file": "patch-21-29.pck",
-  "size": 7940024,
-  "sha256": "cf7a332bee469a0bc6f6ee879d4262b7f4591e3296deb19148bdf759c541f3f9",
-  "sig": "GpY38BRgvfrLvGGWZccHkZv65rGChqwMmSZn3uce18l201hquCNusP/r0aE07LNkB8BAeVPpyHdeEuPtbx1igfkIZ5D6pNTl2N4OmH0G5zrRUstT7oLGMe6mdPdz444sSNPyon0JYttZIfZUjPS5hsY4fNBA5Odpzo5sVrMcgeAOZJ8ajTpTBDFxmLyZ2wA5uAWS4DCby8gBIG6JK+njIa0P8QhdbECa1A6wOMgpiYSfPKNHu8pEjF07bIF4K/xSPWSPPEXIhv6sEHfvIEfeKgJMz78AVRITchZ4Owllvyct+YpGntpp1qErm8rCUxGWuCfFuqzfvyecwtrxYK59Mw=="
+  "file": "patch-21-30.pck",
+  "size": 13364140,
+  "sha256": "45dd17a1e6a2e8dfcb88fe554aae18d76ec2a4411a9a9730c036c65208a8d515",
+  "sig": "MvlV8Sy1VwDMFou99kraY1+r7oU9F42cKiVmmI08D09q1JNWhiKbSpmXlHUtCuy/1Usl2LF1q35m3l/fvFiSSxiDYCL2Hzb9FAYxXSbMYBYwVKhj+MpVR6rL8laT4cI2BhL3oheyAbXwcuITKVYVelnJn8YBqmZJzVzkl0pT0CaHDCXlyNN8biQgJvqDOmb6e21VuOIBzMAK5b2n5PgsdQO6tqLrro9EdJK82UZHaLPrljnyiglRELMkq1tpf/xCNDVgLWBwY/W4KO4Y4S5JYPmpG1twpMZWrM6JySlhu4UolaXh+uqemwAB79y3QuARGpK8XJDV3jVqaqQUh/XbjQ=="
  }
 }
