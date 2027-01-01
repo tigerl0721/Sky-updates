@@ -1,9 +1,22 @@
 {
- "code": 26,
- "version": "0.14.1",
- "say": "건물 옮기기 고침",
+ "code": 27,
+ "version": "0.15.0",
+ "say": "색칠 숨바꼭질이 생겼어요! 하얀 솜인형에 색을 칠해 숨어 보세요",
  "apk_code": 21,
  "notes": [
+  {
+   "code": 27,
+   "version": "0.15.0",
+   "list": [
+    "하늘 운동장에 색칠 숨바꼭질이 생겼어요! 하얀 솜인형에 색을 칠해 벽지인 척 숨어요",
+    "배경을 톡 누르면 그 색을 집고, 줄무늬·벽돌·체크·물방울·나뭇잎 무늬 붓은 벽과 딱 이어져요",
+    "숨는 자세 여섯 가지. 벽에 붙고, 바닥에 눕고, 전시품인 척 앉을 수도 있어요",
+    "술래가 가까우면 숨 참기, 휘파람을 불면 1점! 중간에 종이 울리면 자리를 바꿔 다시 칠해요",
+    "술래는 방을 사진으로 남기고, 물총 몇 발로 찾아내요. 들킨 가족은 술래를 도와요",
+    "부엉이 경비원: 온 가족이 한편이 되어 함께 숨는 놀이",
+    "하늘 운동장 창에서 '무궁화 꽃이 피었습니다' 이름이 안 보이던 것을 고쳤어요"
+   ]
+  },
   {
    "code": 26,
    "version": "0.14.1",
@@ -64,9 +77,9 @@
  ],
  "patch": {
   "base": 21,
-  "file": "patch-21-26.pck",
-  "size": 1928856,
-  "sha256": "6570747a0b6e91654a282055ff5b126a033e7ed7f04039624080c7eda3895e96",
-  "sig": "BvMhI41tGGPXcvr+/58O3z9rOIkNb47DB7WXSk9are8kvelNjAicae95YpU/h6pyMvi9ICoHbWQQRqmVbpvonAfxWLkflnbCSlZIUgoMAAfEQa0xUa36JhJ86e7h07pDs8UUSAO6xhJUVuYXt2Z9+YJ7ihHlV/xOAdZjlVEWUJReQTE0WZ/2T14ebIdGOOf9CrBPU7J72LwlJtY25xIOdCb7FoHLIVVk+QZUwDoE/CMNEq+y662Z7ek7TGtc95N7I+RdoJMrwtzV2Mm7zz7y/MzrvTVoyaxIKm7ml9d6NjqDYOVTJ84078TlARP+iWm/m4FV1tOq3Zj7s0JsntUntQ=="
+  "file": "patch-21-27.pck",
+  "size": 5636028,
+  "sha256": "b2356a428d893f7917cbd1a8129e2bd025d6c94912fa527f0e3aeb56f4841dd9",
+  "sig": "jNmunDQoa/o8jtMEOh/XZKG4URUNSn9oPRLkLOGkZy/az/xazc1rmvmVp1Ui+mCCByHmptuNFB/Q9Wv51meuTHufXz5GQCgh4HjkttgI4RfHL7YYjwhzf13BCoSWs2tC/K7DZzVR4zSzG3Hej7bIpa3eZFvgrowT/SM0hXdxP2hMNTboKCxoQY6ZeSAlPZcn5Ll+E+9ZGMB4QpBjYC5OzJDJycZB10TWSmsM6sE8A0XfhU5sPBFhmdt/oVVV9XzU/ym+rglFIl6ZSZ8p7wc77q52y950pi8fef58XYn5azvUPW3O56YYv6Baqgib4eo6FRxzVCUf4YR+vG03zWdgVw=="
  }
 }
