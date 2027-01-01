@@ -1,9 +1,21 @@
 {
- "code": 24,
- "version": "0.13.0",
- "say": "새 보드게임 여섯 가지와 진짜 협동!",
+ "code": 25,
+ "version": "0.14.0",
+ "say": "하늘 운동장이 열렸어요!",
  "apk_code": 21,
  "notes": [
+  {
+   "code": 25,
+   "version": "0.14.0",
+   "list": [
+    "섬에 하늘 운동장이 생겼어요! 학교 건너편의 줄무늬 문을 찾아가 보세요",
+    "놀이 일곱 가지: 무궁화 꽃이 피었습니다, 줄다리기, 달고나 뽑기, 장애물 달리기, 양궁, 승부차기, 강아지 원반",
+    "무궁화 꽃이 피었습니다는 네 가지 어려움으로 골라요. 말이 빨라졌다 느려졌다 하니 조심!",
+    "강아지 원반에서는 우리 집 강아지가 달려가 폴짝 받아 와요",
+    "하늘 운동회: 세 종목, 다섯 종목, 일곱 종목을 이어서 겨루고 시상대에 올라요",
+    "혼자서는 봇들과, 가족과는 저마다 휴대폰으로 넷까지 함께 할 수 있어요"
+   ]
+  },
   {
    "code": 24,
    "version": "0.13.0",
@@ -44,9 +56,9 @@
  ],
  "patch": {
   "base": 21,
-  "file": "patch-21-24.pck",
-  "size": 1110280,
-  "sha256": "08dc725d84b53bef2836749278274cf24fc507043b31f91e3ded975faf7b2100",
-  "sig": "SASzpYNLrLshYwxltJm8VvdUvnZbIdN2K92n+DpsX2ATMQ53D0wYBckppFgh5uTdQvW94mcrOSs99mA5yxX4eWcA773ndkRrdgGNdnFnzAgoL20zIWePQ5xcJQcefVJqGIhg/TjhtP5K6Bx/a+0nV++eVTh2WlNt86qZLSsjcNm69Lr7l7CPXg1ruZ+0+IQjnpfRt7fUrlmPXmgbeb4CEbrbfWbwaxLmjQDegH3yMb/PFhPBEqXS71qwV/31C9B559jD0PYNW/mo4hqaHLGcwzgXFucPA+v3rrvu12pTlN51POBiI56/qKVDCc/h3nCsDtX37L70owonzOUxZNEK2w=="
+  "file": "patch-21-25.pck",
+  "size": 1927848,
+  "sha256": "2ff7726a3b36bc75bf95005facfd7aa47711b26e0ed3cae37211f4e1446ebecd",
+  "sig": "EUkxV62Qq2L5yO9bzMiPfpXfz56A38xDoeF8D9d4v2tw05WIogXEHDiPDL9VVXh2zRJ+J0L++POVsvUtYF4/c7YnhVNWCspJoWFw8xIRUjWuM7L6oKJqbt+CE4chQKWyujcd3fE/+uyCCWf2H991xsiui1n/cXdxd98WFwzyh8RdSgRo3ntiBhhuoQdmMGdFL+CcuBqWnVRlFeEfPlJUQYITs0xmEC3f2i1R6JB3LnIAceNPYNNuysAVdR+jqO7NNk5yr0bQpAvYJae/0RFQYw/6pZS5/E7Qzt6lqODEUWNVIhgOkDo36pqiakOKz7rgXhh8TdAmvqhR/Cpn5jdo7w=="
  }
 }
