@@ -1,9 +1,21 @@
 {
- "code": 34,
- "version": "0.20.2",
- "say": "머리카락 떨림과 반짝이 효과를 고쳤어요",
+ "code": 35,
+ "version": "0.21.0",
+ "say": "섬에 하늘 대련장이 문을 열었어요! 태권도 겨루기, 격파, 품새, 승급 심사",
  "apk_code": 21,
  "notes": [
+  {
+   "code": 35,
+   "version": "0.21.0",
+   "list": [
+    "섬에 하늘 대련장이 문을 열었어요! 하늘 운동장 가까이, 푸른 기와지붕을 찾아가 보세요",
+    "태권도 겨루기: 앞으로 톡 대시, 뒤로 톡 피하기, 꾹 누르면 막기! 닿기 직전에 막으면 바로 받아칠 기회예요",
+    "처음이면 \"연습부터\"를 눌러 보세요. 사범님이 일곱 가지를 하나씩 알려 줘요",
+    "격파: 몇 장을 깰지 몰래 고르고 딱 한 번에! 품새 맞추기: 온 가족이 칼같이 맞추면 '칼군무'",
+    "도장에서 놀면 수련 도장이 쌓여요. 다 모으면 승급 심사! 흰 띠에서 검은 띠까지 올라가요",
+    "대련장 자리에 있던 건물은 가까운 곳으로 옮겨 두었고, 심은 것은 가방에 넣어 드렸어요"
+   ]
+  },
   {
    "code": 34,
    "version": "0.20.2",
@@ -159,9 +171,9 @@
  ],
  "patch": {
   "base": 21,
-  "file": "patch-21-34.pck",
-  "size": 15064440,
-  "sha256": "d531e7582e1160f8bb104873caa16dc8eb29d788f2edcd19bc44592f9350518e",
-  "sig": "E8n+q4UW2mZGnSG285Dv7KbAKYGxFQw38jH/i8rKW68MwG++NKDEgsFWc+uttVf7YucMHGm03dcwgjEU/ZtqxzYM4QdY7GTaA4gXEHe+J9NUpCDqoCl+w3IV2Vn4Y2XI3UuI8/5PV82gSVAN240KjqVo1v55LEJrsxnpTwL+FMGs4fxEMezfJq46BTTcsSgFccjPpmtNxnz+oZun3i4TaocanRrjjfe9IrSXKHiGgAUrH40MpuOCiG2MdvrgODGx1UPOwSvb76A+RE4YKQOTwd2v6G7ILrbcP4TmPVmM3yp+S9HR3mFm5FSjLzg4KigK6zBZvUGMOPsOGZbcMqwhww=="
+  "file": "patch-21-35.pck",
+  "size": 15065512,
+  "sha256": "2c7d831d0cd103ef2dc992e62ecd953d4f502193256ae87cc68ca4ec53c330a4",
+  "sig": "Kz9oMZo8eaYJf55rnv2hqbQw32PUeTojoWRlfMgIsOCTO3h4htDuwsOT61egyFs0349S58+1J8jUiKePMKxdElgAs0B5yVqdQYcYs8w04MIeWLSGlmSAB5uGuqSSVb90cjmjRK3tFzfmNOz9GObJAcc7uznP0BPhZi70Nam+6jmsVkjYAYKgmUj9dDrmtp9gnzXesF4ZBB4XI6y7EgF/4CZHo0obaVGG5eeRv2ypPBf0s9PLv6s3ghyDKmT2XQR8lZCHiCuDGmqSX0/jkYmjOr6wqfw/nqnvJqhVim+h0AV57ctLe9/8DSa48hqSP/fGBuR/7Y+QZq2kwJ4IwjDmaA=="
  }
 }
