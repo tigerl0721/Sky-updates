@@ -1,9 +1,22 @@
 {
- "code": 37,
- "version": "0.23.0",
- "say": "다섯 보석과 별지기의 탑, 윗직업",
+ "code": 38,
+ "version": "0.24.0",
+ "say": "전래놀이 다섯과 태권도 새 차기 둘",
  "apk_code": 21,
  "notes": [
+  {
+   "code": 38,
+   "version": "0.24.0",
+   "list": [
+    "하늘 운동장에 전래놀이 다섯이 새로 생겼어요: 딱지치기, 비석치기, 공기놀이, 팽이 싸움, 둥글게 둥글게! 종합 운동회에도 나와요",
+    "딱지치기: 들린 모서리를 노려서 탁! 내 딱지를 칠 때는 꾹 눌러 버텨요",
+    "비석치기: 발등에서 머리까지, 돌을 얹고 살금살금. 서두르면 떨어져요",
+    "공기놀이: 던지고 받는 사이에 많이 집을수록 점수가 쑥! 마지막 꺾기에서 몇 점을 걸까요?",
+    "팽이 싸움: 묵직이, 날쌘이, 오래돌이 가운데 몰래 골라 부딪쳐요",
+    "둥글게 둥글게: 부른 수만큼 통나무집에 모여요. 갑자기 수가 바뀌기도 해요!",
+    "태권도 겨루기에 두 차기가 생겼어요. 내려찍기는 막기 위로 떨어지고, 몸통을 톡톡 두 번 누르면 나래차기가 피하는 사람을 쫓아가요. 사범님이 먼저 가르쳐 줘요"
+   ]
+  },
   {
    "code": 37,
    "version": "0.23.0",
@@ -197,9 +210,9 @@
  ],
  "patch": {
   "base": 21,
-  "file": "patch-21-37.pck",
-  "size": 17182588,
-  "sha256": "0f910d1a48fe4cf83ed13575c319f5a948b8a386e6d6773756ed7d08ad0ef8a3",
-  "sig": "KvctvxGLFQ5CJcYSnQC/Rsf8FVcEuXdpCKlOTYEODyySKgRbnP63mH1rtnv2S3JTNS0+mWHME9NuIvKvTJp18PNgET7DPpEUtY7b/iVLr8l/cSWqxQZw7vp/gw3tPbarqgOT4/7VDULbMEsoQzcU7exo2W4asnPmh4HNlKfItgiXJS5LSDJ/SKVfwSLTRsUW4p4kUWS9lxmK4docwumzWhD0RbV8sL5Gb515XMN3oqdqOL1Bm503XSNAFt0VChvVBBeLKmMp0ZA5d5V+e8vDOUZjbDY9L60mZpmM5LK4gkUDcRhnWPmC5uFIb6/MpsHws4lcuhtC9pVieQljfBNIeQ=="
+  "file": "patch-21-38.pck",
+  "size": 17382604,
+  "sha256": "1e7ebe117119334da5295cb2d87d7f22cd35a464211082715715bfcb73cb6703",
+  "sig": "mpDhI89uebdYoLYPDtbUTgna5d6C2ZB3UQEyIehXHejbb+LuvKM0WAk/52dn2C4uox8/ccqSAMqPsEA2yT51RKs9SsMvQayOtcJSwt8vAaFDdgxLbh4Pbw6de8mn0exekh47eLGsNjzIFW0vg0doP395TxvjZ2PiZeEFAYlVcxAFsEEDYhbu+6FX4TJwDb38fUoYOGP1f297g3SgnZEZNi1/nzy1PbTCMHCeFu48R1vLIYi4I3SSvayXgpVEV43Ip2SKCRwWdVLK43aKhxtxO53sVAm6tddrTdh+4YcifONXSBbKgR8mWOqlwLwK9s0caeso/R/sdxNuRPP7k6I5+w=="
  }
 }
