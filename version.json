@@ -1,9 +1,22 @@
 {
- "code": 35,
- "version": "0.21.0",
- "say": "섬에 하늘 대련장이 문을 열었어요! 태권도 겨루기, 격파, 품새, 승급 심사",
+ "code": 36,
+ "version": "0.22.0",
+ "say": "색칠 숨바꼭질을 새로 만들고, 무궁화에 목소리와 번개가 생겼어요",
  "apk_code": 21,
  "notes": [
+  {
+   "code": 36,
+   "version": "0.22.0",
+   "list": [
+    "색칠 숨바꼭질을 통째로 다시 만들었어요! 이제 성과 들판 열 곳에서, 무릎만 한 솜인형이 되어 숨어요",
+    "벽이든 항아리든 곁에 서서 \"물들기\" 한 번이면 그 색과 무늬가 온몸에! 물건 모습을 따라 할 수도 있어요",
+    "직접 칠하기도 쉬워졌어요: 붓·사인펜·스프레이·물감통·도장, 마음대로 고르는 색, 되돌리기와 크게 보기. 그림 방에서 천천히 그려 간직해 두면 놀 때 바로 입어요",
+    "술래의 물총은 쏘아도 저절로 다시 차요. 구경만 하는 일이 없어요",
+    "구름 밀치기: 꽉 모아서, 달려오며, 옆이나 등 뒤에서, 그 사람이 가던 쪽으로 밀면 훨씬 멀리 주르륵! 서로 마주 밀면 쾅! 밀릴 때 막대를 반대로 밀면 버텨요",
+    "무궁화 꽃이 피었습니다: 다섯 판으로 늘고 목소리가 생겼어요(컴퓨터가 읽는 목소리예요). 천천히 말하다 끝이 훅 빨라지는 함정이 일곱 가지!",
+    "무궁화에서 걸리면 번개가 찌릿! 해골이 번쩍번쩍하다가 벌러덩 넘어지고, 출발선에서 다시 나타나요. 판이 갈수록 결승선도 멀어져요"
+   ]
+  },
   {
    "code": 35,
    "version": "0.21.0",
@@ -171,9 +184,9 @@
  ],
  "patch": {
   "base": 21,
-  "file": "patch-21-35.pck",
-  "size": 15065512,
-  "sha256": "2c7d831d0cd103ef2dc992e62ecd953d4f502193256ae87cc68ca4ec53c330a4",
-  "sig": "Kz9oMZo8eaYJf55rnv2hqbQw32PUeTojoWRlfMgIsOCTO3h4htDuwsOT61egyFs0349S58+1J8jUiKePMKxdElgAs0B5yVqdQYcYs8w04MIeWLSGlmSAB5uGuqSSVb90cjmjRK3tFzfmNOz9GObJAcc7uznP0BPhZi70Nam+6jmsVkjYAYKgmUj9dDrmtp9gnzXesF4ZBB4XI6y7EgF/4CZHo0obaVGG5eeRv2ypPBf0s9PLv6s3ghyDKmT2XQR8lZCHiCuDGmqSX0/jkYmjOr6wqfw/nqnvJqhVim+h0AV57ctLe9/8DSa48hqSP/fGBuR/7Y+QZq2kwJ4IwjDmaA=="
+  "file": "patch-21-36.pck",
+  "size": 15633120,
+  "sha256": "05ee7acc0782327997da7b1605970843e2c4c5ba70f8a426a0e8e0863d104d3e",
+  "sig": "US/A8WN7XlwkWkV5+eodxPJPLfrH8JPqbyvv8zVcYx0BnqmHw2xODujpiQ/oPu1snH2efyhwoSZVNTvVq639v4qfAgrsdsGj+CuARH55Bw7vrU+JBaaJJ68SSaOCVRWcyJPkLzmh0wxqV5b48yYyeIynuqrIz6UqGB+q9ebDOVt/cbh9ImXgtp42GAHaVJ9ziqlsBiGBva2MUr8qJQ2gcTnUvUmDt/oMDyZg/iGO4AL3llHbYLiD7vJfwPXmWVLqrTkXeKIoRO33UN3L40tuGY/uXnTE/wtnyfUTOhkEO6CD+9AbFrF2hu34IOlIYw3S7BeCkNf5GBo1Kh9uLY+9BQ=="
  }
 }
